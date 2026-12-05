@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BufferOverflow/BufferOverflow.vcxproj" Id="4fc2815f-6d6e-4987-ae70-d33e20fe3992" />
+</Solution>

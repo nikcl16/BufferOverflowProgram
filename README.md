@@ -1,7 +1,7 @@
 # BufferOverflowProgram
 
 A console-based application that validates user input to prevent buffer overflow.  The program receives input, checks its validity, and stores its data in a SQLite table.<br>
-Made by Nikki Buffington for the CS 499 Computer Science Capstone, Enhancements One and Three.
+Made by Nikki Buffington for the CS 499 Computer Science Capstone, Enhancements One and Three, viewable [here](https://nikcl16.github.io/).
 
 ## Enhancement One Narrative: Software Design and Engineering
 
